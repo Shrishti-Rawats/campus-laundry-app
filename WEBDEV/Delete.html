@@ -1,0 +1,246 @@
+<DOCTYPE! html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=0.3, maximum-scale=5.0, user-scalable=yes, shrink-to-fit=yes">
+        
+        <title>Delete Account</title>
+  
+        <meta name="description" content="Quick, affordable, and convenient laundromat service for college students. Book slots online and get your clothes fresh and clean.">
+
+        <meta name="keywords" content="laundry, laundromat, wash and go, college laundry, soak and spin, washing machine service, NIT Warangal">
+
+        <meta name="author" content="Team Members: Aarushi Garg, Hithaishi U, Prajkta Patidar, Shrishti Rawat">
+
+        <meta name="robots" content="index, follow">
+
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+        <meta http-equiv="Content-Language" content="en">
+
+        <link rel="icon" href="logo.jpg" type="images-ico/jpg">
+
+        <link rel="apple-touch-icon" sizes="180x180" href="logo.jpg">
+
+        <meta name="theme-color" content="#8075FF">
+                <script src="OnSide.js" defer></script>
+
+
+<!--        <meta property="og:title" content="Soak & Spin - College Laundromat">
+        <meta property="og:description" content="Affordable and convenient laundry service for students. Book a wash slot online.">
+        <meta property="og:image" content="https://example.com/logo.png">
+        <meta property="og:url" content="https://example.com">
+        <meta property="og:type" content="website">
+
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Soak & Spin - College Laundromat">
+        <meta name="twitter:description" content="Quick and clean laundry services for students. Book slots online now.">
+        <meta name="twitter:image" content="https://example.com/logo.png">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href=".css">
+
+        <script src=".js" defer></script>-->
+        
+         <link rel="stylesheet" href="Delete.css">
+
+         <!--font special type-->
+        <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+         <!-- Navigation Bar -->
+        <header>
+            <nav class="navbar">
+                <!-- Logo -->
+                <div class="logo">
+                    <img src="logo.jpg" alt="Soak & Spin Logo">
+                    <span>Soak & Spin</span>
+                </div>
+
+                <!-- Menu -->
+                <ul class="nav-links">
+                    <li><a href="Home.html" class="btn-outline">Home</a></li>
+                    <li><a href="AboutUs.html" class="btn-outline">About us</a></li>
+                    <li><a href="Services.html" class="btn-outline">Services</a></li>
+                    <li><a href="Pricing.html" class="btn-outline">Pricing</a></li>
+                    <li><a href="Login.html" class="btn-outline">Login</a></li>
+                    <li><a href="Profile.php" class="btn-filled">Profile</a></li>
+                </ul>
+            </nav>
+        </header>
+        <!-- navigation bar ends here-->
+
+
+<!--the main part of rules of deleting account starts here-->
+
+<section class="delete-account-section">
+    <div class="container mx-auto px-4 py-8">
+        <div class="text-center mb-8">
+            <img src="https://assets.ucleanlaundry.com/assets/images/delete.svg" alt="Delete Account Icon" class="mx-auto mb-4" />
+            <h1 class="text-3xl font-semibold text-green-800">DELETE ACCOUNT</h1>
+            <p class="text-gray-600 mt-2">
+                This is the Delete Account page for deleting your user account on UClean.
+            </p>
+            <p class="text-gray-600 mt-1">
+                This will permanently delete your account and you will lose access to all data and services effective immediately.
+            </p>
+            <p class="text-gray-600 mt-1">
+                We value your feedback and would appreciate it if you could let us know why you are deleting your account. Please choose one of the options below:
+            </p>
+        </div>
+
+        <form action="/account/delete/368137" method="POST" class="max-w-lg mx-auto bg-white p-6 rounded shadow">
+            <h2 class="text-lg font-medium text-green-700 mb-4">Reason for deleting your account</h2>
+            <p class="text-gray-500 mb-6">If you need to delete an account and you're prompted to provide a reason:</p>
+
+            <div class="space-y-4 mb-6">
+                <label class="flex items-center">
+                    <input type="checkbox" name="reasons[]" value="no_longer_using" class="form-checkbox" />
+                    <span class="ml-2">No longer using the service/platform</span>
+                </label>
+
+                <label class="flex items-center">
+                    <input type="checkbox" name="reasons[]" value="found_better_alternative" class="form-checkbox" />
+                    <span class="ml-2">Found a better alternative</span>
+                </label>
+
+                <label class="flex items-center">
+                    <input type="checkbox" name="reasons[]" value="privacy_concerns" class="form-checkbox" />
+                    <span class="ml-2">Privacy concerns</span>
+                </label>
+
+                <label class="flex items-center">
+                    <input type="checkbox" name="reasons[]" value="too_many_emails" class="form-checkbox" />
+                    <span class="ml-2">Too many emails/notifications</span>
+                </label>
+
+                <label class="flex items-center">
+                    <input type="checkbox" name="reasons[]" value="difficulty_navigating" class="form-checkbox" />
+                    <span class="ml-2">Difficulty navigating the platform</span>
+                </label>
+
+                <label class="flex items-center">
+                    <input type="checkbox" name="reasons[]" value="account_security" class="form-checkbox" />
+                    <span class="ml-2">Account security concerns</span>
+                </label>
+
+                <label class="flex items-center">
+                    <input type="checkbox" name="reasons[]" value="personal_reasons" class="form-checkbox" />
+                    <span class="ml-2">Personal reasons</span>
+                </label>
+
+                <label class="flex items-center">
+                    <input type="checkbox" name="reasons[]" value="others" class="form-checkbox" />
+                    <span class="ml-2">Others</span>
+                </label>
+            </div>
+
+            <div class="mb-6">
+                <label class="flex items-center">
+                    <input type="checkbox" name="confirmation" required class="form-checkbox" />
+                    <span class="ml-2">I understand that deleting my account is permanent, and the data cannot be restored.</span>
+                </label>
+            </div>
+
+            <button 
+    type="submit" 
+    class="w-full bg-purple-700 text-white py-2 px-4 rounded hover:bg-purple-800 transition"
+    id="deleteBtn">
+    Delete Account
+</button>
+
+<script>
+    // Get the button element
+    const deleteBtn = document.getElementById("deleteBtn");
+
+    // Add a click event listener
+    deleteBtn.addEventListener("click", function (event) {
+        event.preventDefault(); // Stops auto form submission
+        alert("⚠️ Are you sure you want to delete your account?");
+    });
+</script>
+
+        </form>
+    </div>
+</section>
+
+
+
+<!--the main part ends here-->
+
+<!-- Footer starts here -->
+        <footer class="footer">
+  <div class="footer-container">
+    
+    <!-- Left Section -->
+    <div class="footer-section about">
+      <img src="logo.jpg" alt="Soak & Spin Logo" class="footer-logo">
+      <p class="tagline"><em>Because clean clothes matter</em></p>
+      <p>
+        Soak & Spin is NITW's only dry cleaning store accepting orders from 
+        16+ HoRs inside the campus and providing services to 7000+ students.
+      </p>
+    </div>
+
+    <!-- Middle Section -->
+    <div class="footer-section links">
+      <h3>Pages</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">FAQs</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="footer-section contact">
+      <h3>Contact Us</h3>
+      <ul>
+        <li><i class="fas fa-envelope"></i> soak&spin25@gmail.com</li>
+        <li><i class="fas fa-phone"></i> +91 9944001133</li>
+        <li><i class="fas fa-map-marker-alt"></i> 
+          13th Block, National Institute of Technology Warangal,<br>
+          Hanamkonda, Telangana - 605004
+        </li>
+      </ul>
+    </div>
+
+    <!-- Social Section -->
+    <div class="footer-section social">
+      <h3>Follow Us</h3>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/share/1KLdNiT4Dp/"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://x.com/home"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.instagram.com/soaka_ndspin?igsh=NW1uYjZyam55bGZy"><i class="fab fa-instagram"></i></a>
+        <a href="https://youtube.com/@soakandspin123?si=yZyK5H604MltOsl1"><i class="fab fa-youtube"></i></a>
+      </div>
+
+      <h3 class="social-subheading">Find our website from</h3>
+      <div class="social-icons">
+        <a href="#"><i class="fas fa-globe"></i></a>
+        <a href="#"><i class="fab fa-chrome"></i></a>
+        <a href="#"><i class="fab fa-edge"></i></a>
+        <a href="#"><i class="fab fa-firefox"></i></a>
+      </div>
+    </div>
+  </div>
+
+                <div class="footer-bottom">
+                    <p class="copyright">&copy; 2025 Your Company. <br> All rights reserved.</p>
+                    <p class="policies">
+                        <a href="#">Privacy Policy</a> <br>
+                        <a href="#">Terms and Conditions</a>
+                    </p>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

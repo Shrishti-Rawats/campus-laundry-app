@@ -1,0 +1,10 @@
+# Ignore the massive Node packages directory
+node_modules/
+
+# Ignore local configuration and sensitive environment files
+.env
+.env.local
+
+# Ignore system-generated files that clutter folders
+.DS_Store
+Thumbs.db
