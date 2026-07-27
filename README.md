@@ -1,4 +1,4 @@
-# Campus Laundry Management Web Application
+# Campus Laundry Management Web Application - Soak&Spin
 
 A full-stack web application designed to streamline and automate laundry tracking and scheduling for university students. This project was developed as a practical campus utility solution to optimize service management and improve student day-to-day convenience.
 
